@@ -1,1 +1,153 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Espaços do Colégio Benedita Rosa Rezende</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <span class="marca">Colégio Benedita Rosa Rezende</span>
+        <nav class="paginas" aria-label="Páginas do projeto">
+            <button type="button" data-pagina="pagina1" aria-current="page">
+                <i class="fa-solid fa-images" aria-hidden="true"></i> Página 1
+            </button>
+            <button type="button" data-pagina="pagina2">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Página 2
+            </button>
+            <button type="button" data-pagina="pagina3">
+                <i class="fa-solid fa-camera" aria-hidden="true"></i> Página 3
+            </button>
+        </nav>
+    </header>
+
+
+    <aside class="menu-lateral">
+        <nav aria-label="Cores da página ativa">
+            <h2>Cor da página</h2>
+            <button type="button" data-cor="azul" aria-pressed="true">
+                <i class="fa-solid fa-droplet azul" aria-hidden="true"></i> Azul
+            </button>
+            <button type="button" data-cor="verde" aria-pressed="false">
+                <i class="fa-solid fa-leaf verde" aria-hidden="true"></i> Verde
+            </button>
+            <button type="button" data-cor="rosa" aria-pressed="false">
+                <i class="fa-solid fa-heart rosa" aria-hidden="true"></i> Rosa
+            </button>
+            <button type="button" data-cor="amarelo" aria-pressed="false">
+                <i class="fa-solid fa-sun amarelo" aria-hidden="true"></i> Amarelo
+            </button>
+            <button type="button" data-cor="lilas" aria-pressed="false">
+                <i class="fa-solid fa-star lilas" aria-hidden="true"></i> Lilás
+            </button>
+        </nav>
+    </aside>
+
+
+    <aside class="imagens-fixas" aria-label="Imagens em destaque">
+        <figure>
+            <img src="imagens/jardim.webp" alt="Canteiros em um jardim escolar ilustrativo">
+            <figcaption>Jardim</figcaption>
+        </figure>
+        <figure>
+            <img src="imagens/arte.webp" alt="Materiais de arte sobre uma mesa">
+            <figcaption>Arte</figcaption>
+        </figure>
+    </aside>
+
+
+    <div class="coluna-central">
+        <main id="conteudo" tabindex="-1">
+            <section class="pagina" id="pagina1" data-cor="azul" aria-labelledby="titulo1">
+                <h1 id="titulo1">Espaços que ensinam</h1>
+                <p>Conheça cinco ambientes escolares ilustrados nesta galeria.</p>
+                <figure class="carrossel">
+                    <div class="janela" id="janela-carrossel">
+                        <img id="imagem-anterior" class="slide" src="imagens/biblioteca.webp" alt="" hidden>
+                        <img id="imagem-carrossel" class="slide" src="imagens/biblioteca.webp" alt="Estantes de livros em uma biblioteca">
+                    </div>
+                    <figcaption id="legenda-carrossel">1 de 5 · Biblioteca</figcaption>
+                </figure>
+                <button type="button" class="botao" id="pausar" aria-pressed="false">
+                    <i class="fa-solid fa-pause" aria-hidden="true"></i>
+                    Pausar reprodução automática
+                </button>
+            </section>
+
+
+            <section class="pagina" id="pagina2" data-cor="verde" aria-labelledby="titulo2" hidden>
+                <h1 id="titulo2">Aprender fazendo</h1>
+                <p>Clique em um cartão para girá-lo e ler o desafio. Clique novamente para voltar.</p>
+                <div class="cards">
+                    <button type="button" class="card" aria-pressed="false" aria-label="Virar cartão Ler">
+                        <span class="card-interno">
+                            <span class="face frente">
+                                <i class="fa-solid fa-book-open" aria-hidden="true"></i><strong>Ler</strong>
+                            </span>
+                            <span class="face verso" aria-hidden="true">Indique um livro e escreva uma frase sobre o que o torna interessante.</span>
+                        </span>
+                    </button>
+                    <button type="button" class="card" aria-pressed="false" aria-label="Virar cartão Investigar">
+                        <span class="card-interno">
+                            <span class="face frente">
+                                <i class="fa-solid fa-flask" aria-hidden="true"></i><strong>Investigar</strong>
+                            </span>
+                            <span class="face verso" aria-hidden="true">Escreva uma pergunta sobre o ambiente da escola e proponha como investigá-la.</span>
+                        </span>
+                    </button>
+                    <button type="button" class="card" aria-pressed="false" aria-label="Virar cartão Criar">
+                        <span class="card-interno">
+                            <span class="face frente">
+                                <i class="fa-solid fa-palette" aria-hidden="true"></i><strong>Criar</strong>
+                            </span>
+                            <span class="face verso" aria-hidden="true">Desenhe um cartaz que incentive o cuidado com um espaço coletivo.</span>
+                        </span>
+                    </button>
+                </div>
+            </section>
+
+
+            <section class="pagina" id="pagina3" data-cor="lilas" aria-labelledby="titulo3" hidden>
+                <h1 id="titulo3">Galeria interativa</h1>
+                <p>Clique ou pressione Enter na imagem para ver a próxima.</p>
+                <figure class="galeria">
+                    <button type="button" id="trocar-imagem" aria-label="Avançar para a próxima imagem">
+                        <img id="imagem-galeria" src="imagens/biblioteca.webp" alt="Estantes de livros em uma biblioteca">
+                    </button>
+                    <figcaption id="legenda-galeria" aria-live="polite">1 de 5 · Biblioteca</figcaption>
+                </figure>
+            </section>
+        </main>
+
+
+    </div>
+
+
+    <footer>
+        <button type="button" id="segredo" aria-label="Abrir surpresa">
+            <i class="fa-solid fa-egg" aria-hidden="true"></i>
+        </button>
+        <p>© 2026 Colégio Benedita Rosa Rezende<span class="direitos">. Todos os direitos reservados.</span></p>
+        <nav class="redes" aria-label="Redes sociais e página web">
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.whatsapp.com/" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+            <a href="https://www.educacao.pr.gov.br/" aria-label="Página web da Educação do Paraná"><i class="fa-solid fa-globe" aria-hidden="true"></i></a>
+        </nav>
+    </footer>
+
+
+    <dialog id="surpresa" aria-labelledby="titulo-surpresa">
+        <h2 id="titulo-surpresa">Você encontrou o ovo escondido!</h2>
+        <p>Desafio extra. Descubra qual evento JavaScript abriu esta janela.</p>
+        <form method="dialog"><button class="botao">Fechar</button></form>
+    </dialog>
+</body>
+</html>
+
+
