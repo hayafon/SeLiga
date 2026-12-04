@@ -148,8 +148,8 @@ figcaption { padding: .35rem .55rem; font-size: .9rem; }
 }
 
 
-[data-cor="azul"] { --cor-pagina: violet; }
-[data-cor="verde"] { --cor-pagina: #e4f1e4; }
+[data-cor="azul"] { --cor-pagina: rgb(202, 202, 255); }
+[data-cor="verde"] { --cor-pagina: #d9ffd9; }
 [data-cor="rosa"] { --cor-pagina: #fae8ed; }
 [data-cor="amarelo"] { --cor-pagina: #fff1c9; }
 [data-cor="lilas"] { --cor-pagina: #eee7f8; }
