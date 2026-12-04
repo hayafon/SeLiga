@@ -38,8 +38,8 @@ h1, h2, p, figure { margin: 0; }
     justify-content: space-between;
     gap: .6rem 1.5rem;
     padding: .65rem clamp(.65rem, 3vw, 2.2rem);
-    background: var(--escuro);
-    color: lightgreen;
+    background: lightgreen;
+    color: white;
 }
 
 
@@ -303,7 +303,7 @@ footer {
 
 
 .redes a { color: inherit; text-decoration: none; }
-.redes a:hover { background: #345654; color: rgba(51, 51, 255, 0.838); }
+.redes a:hover { background: #345654; color: rgb(51, 51, 255); }
 
 
 #segredo {
