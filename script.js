@@ -70,7 +70,7 @@ function avancarCarrossel() {
 function atualizarTemporizador() {
     clearInterval(intervalo);
     if (paginaAtiva.id === "pagina1" && !pausado) {
-        intervalo = setInterval(avancarCarrossel, 5000);
+        intervalo = setInterval(avancarCarrossel, 3000);
     }
 }
 
